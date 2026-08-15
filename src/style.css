@@ -1,0 +1,5 @@
+:root { color-scheme: dark; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; background:#0b1418; }
+* { box-sizing:border-box; }
+html,body,#shell { width:100%; height:100%; margin:0; overflow:hidden; background:#0b1418; }
+#shell { display:grid; place-items:center; }
+canvas { width:min(100vw, calc(100vh * 16 / 9)); height:min(100vh, calc(100vw * 9 / 16)); image-rendering:pixelated; outline:none; display:block; }
